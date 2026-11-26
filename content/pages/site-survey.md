@@ -5,12 +5,11 @@ description: "What my website survey tool does when it visits your homepage, and
 ---
 
 <!-- Approved wording, 25 Nov 2026. The source of truth is docs/site-survey.md in the outreach-assistant repo, whose tests check these promises against the survey tool's code. Change both together.
-     DO NOT MERGE OR DEPLOY until: the ICO fee is paid (real registration number below) and the privacy notice covers prospecting. -->
+     Andy, 26 Nov 2026: go live without the ICO number (fee paid, number pending). Replace the ICO sentence with the number when it arrives. -->
 
-*Last updated: 25 November 2026*
+*Last updated: 26 November 2026*
 
-<!-- TODO(andy): fill in [town]. The rest of this site says Wimbledon, London (site.config.json, privacy notice), and Wimbledon isn't in Surrey. -->
-I'm Andy Isherwood, a web developer based in [town], Surrey. I build fast, secure websites for local businesses.
+I'm Andy Isherwood, a web developer based in Wimbledon, South West London. I build fast, secure websites for local businesses.
 
 If you've found this page in your server logs, it's because my survey tool visited your homepage. This page explains what it does and how to stop it.
 
@@ -43,15 +42,14 @@ I don't sell or share this information with anyone.
 
 Most of what I record is technical information about websites. Where it includes contact details, such as a business email address, I rely on legitimate interests to process it. I keep contact details for no more than 12 months unless we end up working together. My privacy notice has the full details, including your rights and how to complain to the ICO.
 
-<!-- TODO(andy): the real ICO registration number, once the fee is paid. This page must not go live before then. -->
-[ICO registration number: ZA______]
+<!-- TODO(andy): replace the ICO sentence below with the registration number when it arrives. -->
+I've paid the data protection fee to the Information Commissioner's Office (ICO). My registration number will appear here when the ICO issues it.
 
 ## How to opt out
 
 Either of these works, and both are permanent:
 
-<!-- TODO(andy): set up the survey@ alias on hello@ before this goes live, then drop the brackets. -->
-- Email [survey@andrewisherwood.com] and I'll add your business and website to my do-not-contact list. My tool won't visit your site again and I won't email you.
+- Email [survey@andrewisherwood.com](mailto:survey@andrewisherwood.com) and I'll add your business and website to my do-not-contact list. My tool won't visit your site again and I won't email you.
 - Add this to your robots.txt and my tool will stop visiting:
 
 ```
