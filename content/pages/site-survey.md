@@ -5,9 +5,9 @@ description: "What my website survey tool does when it visits your homepage, and
 ---
 
 <!-- Approved wording, 25 Nov 2026. The source of truth is docs/site-survey.md in the outreach-assistant repo, whose tests check these promises against the survey tool's code. Change both together.
-     Andy, 26 Nov 2026: go live without the ICO number (fee paid, number pending). Replace the ICO sentence with the number when it arrives. -->
+     Andy, 26 Nov 2026: go live without the ICO number (fee paid, number pending). Number added 28 Nov 2026. -->
 
-*Last updated: 26 November 2026*
+*Last updated: 28 November 2026*
 
 I'm Andy Isherwood, a web developer based in Wimbledon, South West London. I build fast, secure websites for local businesses.
 
@@ -42,8 +42,7 @@ I don't sell or share this information with anyone.
 
 Most of what I record is technical information about websites. Where it includes contact details, such as a business email address, I rely on legitimate interests to process it. I keep contact details for no more than 12 months unless we end up working together. My privacy notice has the full details, including your rights and how to complain to the ICO.
 
-<!-- TODO(andy): replace the ICO sentence below with the registration number when it arrives. -->
-I've paid the data protection fee to the Information Commissioner's Office (ICO). My registration number will appear here when the ICO issues it.
+I'm registered with the Information Commissioner's Office (ICO) as a data controller, registration number ZC312925.
 
 ## How to opt out
 

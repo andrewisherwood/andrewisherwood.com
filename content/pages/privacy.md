@@ -6,13 +6,13 @@ description: "How Andrew Isherwood handles personal details: enquiries through t
 
 <!-- TODO(andy): plain-English, not legal advice. Enquiry retention set to 12 months on 26 Nov to match prospecting; change it if you prefer. -->
 
-*Last updated: 26 November 2026*
+*Last updated: 28 November 2026*
 
 This notice explains what happens to personal details in two cases: when you get in touch with me, and when I find your business while looking for companies I might be able to help. The second part is under "Finding businesses I might help".
 
 ## Who I am
 
-This site is run by Andrew Isherwood, a web designer and developer based in Wimbledon, London. I'm the controller of the personal details described here, and I've paid the data protection fee to the Information Commissioner's Office (ICO). You can reach me at [build@andrewisherwood.com](mailto:build@andrewisherwood.com).
+This site is run by Andrew Isherwood, a web designer and developer based in Wimbledon, London. I'm the controller of the personal details described here, and I'm registered with the Information Commissioner's Office (ICO), registration number ZC312925. You can reach me at [build@andrewisherwood.com](mailto:build@andrewisherwood.com).
 
 ## What I collect
 
