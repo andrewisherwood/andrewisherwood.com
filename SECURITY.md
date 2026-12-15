@@ -60,3 +60,24 @@ _(No reviews yet)_
 - `TODO.*security`
 - `FIXME.*auth`
 - `HACK`
+
+### Scan — 141eca5 (2026-02-18T21:49:58Z)
+
+**Commit:** `141eca5` | **Files scanned:** 2 | **Findings:** 7
+
+- **LOW** `console.log` — build.js:176
+- **LOW** `console.log` — build.js:228
+- **LOW** `console.log` — build.js:254
+- **LOW** `console.log` — build.js:282
+- **LOW** `console.log` — build.js:327
+- **LOW** `console.log` — build.js:333
+
+
+### Scan — ebcc654 (2026-11-20T14:28:13Z)
+
+**Commit:** `ebcc654` | **Files scanned:** 8 | **Findings:** 4
+
+- **LOW** `console.log` — build.js:60
+- **LOW** `console.log` — build.js:74
+- **LOW** `console.log` — build.js:187
+

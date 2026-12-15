@@ -7,6 +7,13 @@
 <language>en-gb</language>
 <atom:link href="https://andrewisherwood.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>The BBC Wasn&#39;t Hacked. Its Vendor Was.</title>
+<link>https://andrewisherwood.com/blog/bbc-wasnt-hacked-its-vendor-was/</link>
+<guid>https://andrewisherwood.com/blog/bbc-wasnt-hacked-its-vendor-was/</guid>
+<pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+<description>The BBC, HSBC and IKEA served malware through a trusted A/B testing script. Here&#39;s what happened, and five things to check on your own site.</description>
+</item>
+<item>
 <title>The Spec Is the Prompt</title>
 <link>https://andrewisherwood.com/blog/the-spec-is-the-prompt/</link>
 <guid>https://andrewisherwood.com/blog/the-spec-is-the-prompt/</guid>
